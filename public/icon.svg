@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 170) rotate(90) scale(190)">
+      <stop stop-color="#4A9EFF" stop-opacity="0.95" />
+      <stop offset="1" stop-color="#4A9EFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="panel" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141428" />
+      <stop offset="1" stop-color="#080810" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#panel)" />
+  <path d="M256 72L390 148V304L256 380L122 304V148L256 72Z" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="12" />
+  <path d="M256 126L345 177V279L256 330L167 279V177L256 126Z" fill="rgba(74,158,255,0.06)" stroke="rgba(74,158,255,0.45)" stroke-width="10" />
+  <circle cx="256" cy="220" r="92" fill="url(#glow)" />
+  <path d="M214 214L256 170L298 214L256 258L214 214Z" fill="#E8E8F0" fill-opacity="0.92" />
+  <path d="M180 334H332" stroke="#E8E8F0" stroke-opacity="0.7" stroke-width="14" stroke-linecap="round" />
+</svg>
